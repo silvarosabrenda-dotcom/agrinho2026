@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnologia no Campo e Segurança Alimentar</title>
+
+<!-- Fonte estilosa -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+/* Reset e fonte */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+    background-image: url('https://i.imgur.com/0sZcVdJ.jpg'); /* link de exemplo, pode substituir */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color:white;
+}
+.overlay{
+    background: rgba(0,0,0,0.6);
+    min-height:100vh;
+    padding:20px;
+    transition: all 0.5s;
+}
+
+/* Cabeçalho animado */
+header{text-align:center;padding:40px 20px;}
+.anim-title{font-size:50px;font-weight:800;color:#7CFF6B;text-shadow:2px 2px 10px black;animation:fadeInDown 2s ease-out;}
+.anim-subtitle{font-size:30px;font-weight:600;color:#ffffff;animation:fadeInUp 2s ease-out;margin-bottom:20px;}
+@keyframes fadeInDown{0%{opacity:0; transform: translateY(-50px);}100%{opacity:1; transform: translateY(0);}}
+@keyframes fadeInUp{0%{opacity:0; transform: translateY(50px);}100%{opacity:1; transform: translateY(0);}}
+
+/* Descrição */
+.descricao{text-align:center;font-size:18px;max-width:800px;margin:20px auto;line-height:1.6;}
+
+/* Cards dinâmicos */
+.cards{display:grid;grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));gap:20px;margin-top:30px;}
+.card{
+    background: rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s, background 0.3s;
+    cursor:pointer;
+}
+.card:hover{
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.2);
+}
+.card h3{color:#7CFF6B;margin-bottom:10px;}
+
+/* Botão interativo */
+.btn-info{
+    display:block;
+    margin:30px auto;
+    padding:12px 25px;
+    background:#7CFF6B;
+    color:#000;
+    font-weight:600;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+.btn-info:hover{background:#5ecb4b;transform: scale(1.05);}
+
+/* Texto extra escondido */
+.info-texto{
+    display:none;
+    text-align:center;
+    margin-top:15px;
+    font-size:16px;
+    color:#ffffff;
+}
+
+/* Footer */
+footer{text-align:center;margin-top:40px;padding:20px;font-size:14px;opacity:0.8;}
+</style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+<header>
+    <h1 class="anim-title">🌾 Tecnologia no Campo</h1>
+    <h2 class="anim-subtitle">🍎 Segurança Alimentar</h2>
+</header>
+
+<section class="conteudo">
+    <p class="descricao">
+        A tecnologia no campo está transformando a agricultura, aumentando a produção de alimentos,
+        garantindo qualidade, sustentabilidade e segurança alimentar para todos.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🤖 Agricultura de Precisão</h3>
+            <p>Uso de sensores, drones e GPS para monitorar o solo e otimizar a produção.</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Irrigação Inteligente</h3>
+            <p>Economia de água com sistemas automatizados e eficientes.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Produção Sustentável</h3>
+            <p>Alimentos de qualidade sem prejudicar o meio ambiente.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍎 Segurança Alimentar</h3>
+            <p>Garantia de alimentos suficientes, saudáveis e acessíveis para todos.</p>
+        </div>
+    </div>
+
+    <button class="btn-info" onclick="mostrarInfo()">Clique para saber mais</button>
+    <p id="info" class="info-texto">Tecnologias como drones, sensores e inteligência artificial ajudam os agricultores a produzir mais com menor impacto ambiental.</p>
+
+</section>
+
+<footer>
+    Projeto Agrinho 2026 • Tecnologia e Sustentabilidade 🌱
+</footer>
+
+</div>
+
+<script>
+function mostrarInfo() {
+    const info = document.getElementById('info');
+    info.style.display = info.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
+
